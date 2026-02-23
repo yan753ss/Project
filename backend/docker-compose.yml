@@ -1,0 +1,15 @@
+
+version: "3.9"
+services:
+  user:
+    build: ./user_service
+    ports: ["8000:8000"]
+  product:
+    build: ./product_service
+    ports: ["8001:8001"]
+  order:
+    build: ./order_service
+    ports: ["8002:8002"]
+  notification:
+    build: ./notification_service
+    ports: ["8003:8003"]
