@@ -1,6 +1,6 @@
-# Backend запуск
+ Backend запуск
 
-## 1) Подготовка переменных окружения
+ 1) Подготовка переменных окружения
 
 ```bash
 cd backend
@@ -15,7 +15,7 @@ cp .env.example .env
 docker compose --env-file .env up --build
 ```
 
-## 3) Проверка
+ 3) Проверка
 
 - User: `http://localhost:8000/health`
 - Product: `http://localhost:8001/health`
@@ -23,7 +23,7 @@ docker compose --env-file .env up --build
 - Notification: `http://localhost:8003/health`
 - RabbitMQ UI: `http://localhost:15672` (`guest/guest`)
 
-## 4) Остановка
+ 4) Остановка
 
 ```bash
 docker compose down
